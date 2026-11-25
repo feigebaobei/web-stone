@@ -1,0 +1,514 @@
+2026.11.11
+research 研究、调查、探索
+across 穿过、横过
+reflection 映像、倒影、体现。
+takeaway 外卖餐馆
+honest 诚实的、坦诚的。
+gallery 画廊、走廊
+capability 能力、军事力量。
+anthropic 人类的、有关人类的。
+fluency 流利、流畅
+preference 偏爱、优先权。
+iterate 重复、反复
+demonstrating 示例
+competency 资格、能力
+delegation 委派
+diligence 勤奋
+discernment 洞察力
+description 描述、说明、种类、性质
+mindset 观念模式
+evaluate 评价
+decide 决定
+desire 渴望、希望
+deliver 发表、宣布
+competitor 竞争者、选手
+identify 识别、认出
+complex 复杂的、复合的。
+reach 到达、实现
+dictation 口述、听写
+presentation 授予、颁奖仪式
+instruction 指示、教学
+
+2026.11.12
+estimated 估计的，预计的
+collaboration 合作、协作
+tone 语气、腔调
+instruction 用法说明、操作指南
+retrieval 检索
+augmented 增大的、增加的、增强的
+brand 品牌、商标、铭记。
+colleague 同事、同僚
+arrange 安排、筹备、排列、布置
+artifact 人工制品
+dedicate 致力于、献身于
+conversation 谈话、交谈
+determine 决定、控制、查明
+competitive 竞争的。
+potentially 可能地、潜在地
+adapt 适应、调整
+category 种类
+encounter 遭遇
+execution 执行、实施、完成
+individual 个人的、单独的。个人、个体
+guideline 指导方针、准则、参考
+presentation 典礼、授予
+decide 影响、决定
+survey 调查、测量、勘测
+consideration 考虑、斟酌、报酬
+
+2026.11.13
+process 步骤、程序
+policy 政策、方针
+expence 代价、费用
+find out 查明、找到
+comprehensive 综合性的。
+investigate 侦查
+deliver 递送、发表
+citation 引文
+across 从一边到另一边
+integration 整合、融合
+approach 靠近、接近、接洽
+supplier 供应商
+no matter 不论、不要紧
+practical 真实的、实际的
+profesional 职业的、专业的
+battle 战役、战斗，与……作战
+legal 合法的
+industry 工业、行业
+repetitive 重复乏味的、多次重复的
+finance 金融、财政
+
+2026.11.14
+agentic 代理的
+agent 代理人
+complete 完整的、完全的
+actually 实际上
+permission 许可、同意
+recap 扼要重述、摘要说明
+determine 决定、控制、查明
+set out 出发、启程
+steer 引导、指导
+cautious 小心的、谨慎的
+reach 到达、被看见、达到足够
+compact 紧密的、压缩
+summarize 总结
+
+2026.11.15
+climate 气氛、局势、气候
+approval 赞成、批准、许可
+
+2026.11.16
+explicit 明确的、详细的、露骨的。
+implimentation 实施、执行
+clarify 阐明、澄清
+impliment 执行
+contrast 差异、对比
+specialize 专攻、专门研究
+plan 规划、计划
+supervise 指导（某人）的工作、监督（计划、任务、活动）
+malformed 畸形的
+approve 同意、赞成
+continuously 连续不断地
+criteria 尺度、标准
+confident 自信的
+forth 离开、外出
+affect 影响
+grade 等级、成绩
+crucial 至关重要的、决定性的
+consume 消费
+essential 必不可少的
+beneficial 有益的、有利的
+fresh 新鲜的
+bias 偏见、偏好、倾向、偏倚
+restrict 限制、控制
+resume 恢复。摘要
+friction 摩擦力、分歧
+persistent 执意的、坚持不懈的
+
+2026.11.17
+consume 吃掉、消费、吞掉
+explore 探讨、研究、考察
+relevant 有关的、切题的、正确的、适宜的
+retain 保留、保持、储存
+heavy 重的、沉的、艰涩的
+stay 维持、停留
+productive 多产的、有效益的
+summary 总结、概要
+intermediate 居中的、中间的
+discard 扔掉，被抛弃物
+spot 斑点、污点，看见、注意到
+hit 打、击、命中
+dedicated 致力于、专用
+absent 缺勤的、不存在的
+pacific 太平洋
+coast 海岸
+scope 领域、范围、机遇
+cost 成本、代价
+decade 十年
+exception 例外
+occasionally 偶尔
+expect 期待
+guarentee 确保
+
+2026.11.18
+fundamental 基本的
+responsible 负责的
+expand 扩大、增加、扩展
+intentional 故意的
+capable 有能力的
+collaborative 合作的
+draft 草稿，起草、派遣、选拔
+announce 宣布
+forecast 预测
+pressure 压力、挤压
+judgment 判断力、识别力
+confident 自信的
+workpalce 工作场景
+launch 发动、发起
+certificate 证书、文凭
+invite 邀请
+trial 审判
+brainstorm 灵感
+presentation 颁发、授予
+structure 结构
+statistic 统计数据，统计学
+capture 捕获、夺取、占领
+impressive 令人钦佩的
+hear 听到
+applause 掌声、喝彩
+spam 垃圾邮件
+combine 结合
+supervise 监督、指导
+reinforcement 援兵、加强
+reward 奖励
+bias 偏见、成见
+
+2026.11.19
+potential 潜在的、可能的
+cutoff 切断、中止、截止
+output 产量，生产过程
+accurate 准确的、精确的
+reproduce 复制、模拟
+follow-up 后续的
+constraint 限制、束缚
+effectively 有效地
+timeframe 时间段、时间范围
+look up 查找、查阅
+specify 明确指出
+refine 精练、提纯
+gradual 逐渐的
+decline 下降、衰退、拒绝
+persona 表面现象、伪装
+elevate 提拔、提升、抬起
+utilize 利用、使用
+capability 能力、才能
+phrase 短语、词组
+break up 分开、驱散、拆解
+insight 洞察力
+break through 冲破、穿透
+decision 决定
+gain 获得
+lab (laboratory) 实验室
+recurring 反复出现，再发生
+expertise 专业、专门技能
+expert 专家
+industry 工业、产业
+feedback 回馈意见
+poke 戳、刺
+consideration 考虑
+risk 危险、隐患
+clarity 清晰易懂、思路清晰
+tackle 应付、解决
+tough 坚固的、顽固的
+ambiguous 模棱两可的
+
+2026.11.20
+tailored 定制的
+obviously 明显地
+craft 工艺、手艺
+deliver 递送、交付
+specifically 明确地、具体地
+strategic 战略的、重要的
+emotional 情感的、情绪的
+intelligence 智力、才智、智能
+essential 必不可少的、非常重要的
+inform 通知
+persuade 说服、劝服
+audience 观众
+authenticity 真实性、可靠性
+voice 嗓音、表达
+accountability 责任、责任心
+wisdom 才智、明智
+strategy 策略
+scenario 设想、可能发生的情况
+rapid 快速的、
+variation 变化、变动、变异
+transcript 文字记录
+excel 精通、擅长、超过、胜过
+criteria 标准、准则、尺度
+acting as 充当
+concise 简明的、简洁的
+bullet 子弹、弹丸
+decision 决定、抉择、果断
+speech 演讲
+underrate 低估、看轻
+spirit 精神、心灵、情绪
+feedback 反馈意见、返回信息
+
+2026.11.21
+instant 立刻的、马上的
+presentation 授予、颁发
+demand 强烈要求
+appropriate 合适的、相称的
+engaging 迷人的
+mascot 吉祥物
+enhance 增强
+increase 增长、增大
+engagement 从事、雇用
+
+2026.11.22
+retention 保持、保留
+grab 攫取、抓取
+informed 有知识的、有根据的，通知，通告
+spreadsheet 电子表格
+messy 凌乱的、棘手的
+survey 调查、考察
+frustrating 令人沮丧的、令人苦恼的
+
+2026.11.23
+metric 公制的
+routinely 例行公事的、常规的
+executive 行政的、高档的
+apparel 服装
+e-commerce 电子商务
+revenue 收入、收益
+conversion 转换
+traffic 交通、航行
+retail 零售
+extract 提取、提练
+sentiment 观点、看法
+negative 有害的
+frankly 坦率地、直率地
+motion 动作、运动、手势
+podcast 播客
+unleash 释放出、放开
+amplify 放大
+vibe 氛围
+map out 详细规划
+troubleshoot 排除故障
+attention 注意力
+concept 观念、概念
+predict 预言、预测
+adopt 收集、采纳、接受
+ripple 涟漪
+invest 投入、投资
+
+2026.11.24
+predict 预言、预测
+adopt 收集、采纳、接受
+ripple 涟漪
+invest 投入、投资
+solid 坚固的
+actually 实际上、事实上
+gather 收集、采集
+potential 可能的、潜在的
+incorporate 合并、包含，合成一体的
+motivate 激励、激发
+fail 失败、辜负
+ton 吨
+bit 小块、一点
+transition 转换、转变
+interpret 解释、说明
+instruction 指导
+dialogue 对话
+ultimate 最终的、最后的
+intentional 故意的
+cause 原因，引起
+overlap 重叠
+
+2026.11.25
+2026.11.26
+2026.11.27
+2026.11.28
+2026.11.29
+2026.11.30
+
+回顾
+reflection 映像、倒影、体现。
+takeaway 外卖餐馆
+capability 能力、军事力量。
+preference 偏爱、优先权。
+competency 资格、能力
+diligence 勤奋
+discernment 洞察力
+desire 渴望、希望
+deliver 发表、宣布
+dictation 口述、听写
+estimated 估计的，预计的
+instruction 用法说明、操作指南
+augmented 增大的、增加的、增强的
+arrange 安排、筹备、排列、布置
+dedicate 致力于、献身于
+potentially 可能地、潜在地
+encounter 遭遇
+policy 政策、方针
+expence 代价、费用
+investigate 侦查
+deliver 递送、发表
+citation 引文
+integration 整合、融合
+supplier 供应商
+practical 真实的、实际的
+profesional 职业的、专业的
+legal 合法的
+industry 工业、行业
+repetitive 重复乏味的、多次重复的
+finance 金融、财政
+actually 实际上
+permission 许可、同意
+recap 扼要重述、摘要说明
+set out 出发、启程
+cautious 小心的、谨慎的
+summarize 总结
+climate 气氛、局势、气候
+explicit 明确的、详细的、露骨的。
+implimentation 实施、执行
+clarify 阐明、澄清
+impliment 执行
+contrast 差异、对比
+specialize 专攻、专门研究
+supervise 指导（某人）的工作、监督（计划、任务、活动）
+malformed 畸形的
+continuously 连续不断地
+criteria 尺度、标准
+forth 离开、外出
+crucial 至关重要的、决定性的
+essential 必不可少的
+beneficial 有益的、有利的
+restrict 限制、控制
+resume 恢复。摘要
+persistent 执意的、坚持不懈的
+explore 探讨、研究、考察
+relevant 有关的、切题的、正确的、适宜的
+retain 保留、保持、储存
+discard 扔掉，被抛弃物
+dedicated 致力于、专用
+pacific 太平洋
+exception 例外
+occasionally 偶尔
+guarentee 确保
+expand 扩大、增加、扩展
+intentional 故意的
+capable 有能力的
+collaborative 合作的
+pressure 压力、挤压
+certificate 证书、文凭
+invite 邀请
+trial 审判
+impressive 令人钦佩的
+applause 掌声、喝彩
+supervise 监督、指导
+reinforcement 援兵、加强
+reward 奖励
+potential 潜在的、可能的
+cutoff 切断、中止、截止
+output 产量，生产过程
+accurate 准确的、精确的
+reproduce 复制、模拟
+constraint 限制、束缚
+effectively 有效地
+look up 查找、查阅
+gradual 逐渐的
+decline 下降、衰退、拒绝
+elevate 提拔、提升、抬起
+utilize 利用、使用
+phrase 短语、词组
+break up 分开、驱散、拆解
+break through 冲破、穿透
+decision 决定
+recurring 反复出现，再发生
+expertise 专业、专门技能
+feedback 回馈意见
+clarity 清晰易懂、思路清晰
+tackle 应付、解决
+tough 坚固的、顽固的
+ambiguous 模棱两可的
+tailored 定制的
+obviously 明显地
+craft 工艺、手艺
+deliver 递送、交付
+specifically 明确地、具体地
+strategic 战略的、重要的
+intelligence 智力、才智、智能
+essential 必不可少的、非常重要的
+persuade 说服、劝服
+authenticity 真实性、可靠性
+voice 嗓音、表达
+accountability 责任、责任心
+wisdom 才智、明智
+strategy 策略
+scenario 设想、可能发生的情况
+variation 变化、变动、变异
+transcript 文字记录
+criteria 标准、准则、尺度
+concise 简明的、简洁的
+bullet 子弹、弹丸
+decision 决定、抉择、果断
+underrate 低估、看轻
+spirit 精神、心灵、情绪
+instant 立刻的、马上的
+demand 强烈要求
+appropriate 合适的、相称的
+engaging 迷人的
+mascot 吉祥物
+enhance 增强
+increase 增长、增大
+engagement 从事、雇用
+retention 保持、保留
+grab 攫取、抓取
+informed 有知识的、有根据的，通知，通告
+messy 凌乱的、棘手的
+frustrating 令人沮丧的、令人苦恼的
+routinely 例行公事的、常规的
+apparel 服装
+e-commerce 电子商务
+revenue 收入、收益
+conversion 转换
+retail 零售
+extract 提取、提练
+sentiment 观点、看法
+negative 有害的
+frankly 坦率地、直率地
+motion 动作、运动、手势
+podcast 播客
+unleash 释放出、放开
+amplify 放大
+map out 详细规划
+troubleshoot 排除故障
+attention 注意力
+concept 观念、概念
+predict 预言、预测
+adopt 收集、采纳、接受
+ripple 涟漪
+invest 投入、投资
+predict 预言、预测
+adopt 收集、采纳、接受
+ripple 涟漪
+invest 投入、投资
+solid 坚固的
+actually 实际上、事实上
+gather 收集、采集
+potential 可能的、潜在的
+incorporate 合并、包含，合成一体的
+motivate 激励、激发
+fail 失败、辜负
+ton 吨
+bit 小块、一点
+transition 转换、转变
+interpret 解释、说明
+instruction 指导
+dialogue 对话
+ultimate 最终的、最后的
+intentional 故意的
+cause 原因，引起
+overlap 重叠
