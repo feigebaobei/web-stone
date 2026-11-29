@@ -1,22 +1,21 @@
-让 ai 得到数据洞察力。
+ANN artificial neural network 人工神经网络
 
-- 让 ai 列出 5 个指标
-- 我的领导团队会对以上某特定指标提出哪些建议
-- 从 xx 中寻出数据，以便进行分析
-  用 ai 整理数据集
-- 从 xx 中提取 xx 数据，再转换为 xx 格式。其中包括 xx/xx/xx 列数据。
-- 格式如：`=AI("xxx [b2]")`
+- 输入层
+- 隐藏层
+- 输出层
+  CNN convolution neural network 卷积神经网络
+  RNN recurrent neural network
 
-metric 公制的
-routinely 例行公事的、常规的
-executive 行政的、高档的
-apparel 服装
-e-commerce 电子商务
-revenue 收入、收益
-conversion 转换
-traffic 交通、航行
-retail 零售
-extract 提取、提练
-sentiment 观点、看法
-negative 有害的
-frankly 坦率地、直率地
+unit 单元
+constraint 限制
+deliver 递送、交付、发布
+cluster 组、簇
+discard 仍掉、丢弃
+convolution 卷积
+efficient 效率高的
+sequential 连续的
+exceptionally 极其
+predict 预言
+perform 表演、执行
+translation 翻译
+corpus 全集、文集
